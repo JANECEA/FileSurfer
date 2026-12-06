@@ -96,9 +96,10 @@ To build FileSurfer from source on Windows, you'll need the following:
 
 ---
 
-## 📚 **Documentation (WIP)**  
+## 📚 **Documentation**  
 
 - **[User Guide](docs/UserGuide/UserGuide.md)**: Learn how to use FileSurfer's features.  
+- **[Overview](docs/Documentation/Overview.md)**: Learn how to use FileSurfer's features.  
 - **[Doxygen](https://janecea.github.io/FileSurfer/)**: Look around the generated doxygen documentation.
 
 ---
